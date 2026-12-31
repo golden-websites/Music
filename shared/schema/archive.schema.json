@@ -1,6 +1,5 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://golden-websites.github.io/Music/schema/archive.schema.json",
   "title": "Music Archive",
   "description": "Versioned, static data contract for the curated music archive.",
   "type": "object",
@@ -45,7 +44,7 @@
         "id": { "$ref": "#/$defs/id" },
         "title": { "type": "string", "minLength": 1 },
         "artistIds": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
-        "languageIds": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+        "languageIds": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
         "genreIds": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
         "moodIds": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
         "cover": { "type": ["string", "null"] },

@@ -13,6 +13,10 @@ The initial archive is stored as one versioned JSON document at `website/data/ar
 
 The top-level `schemaVersion` is fixed to `1.0.0` while this initial contract is in use. The schema version changes only when the contract changes.
 
+## Languages
+
+Languages describe the language of a track's lyrics only. `languageIds` may be an empty array for instrumental or otherwise unidentified tracks. "Instrumental" is not a language and is not stored in the `languages` collection.
+
 ## Stable IDs
 
 Every record has a lowercase stable ID. IDs are references, not display names, so changing a title or label does not break relationships. The assistant should generate IDs and preserve them during edits. It should reject duplicate IDs and broken references.
@@ -35,7 +39,7 @@ Every record has a lowercase stable ID. IDs are references, not display names, s
 4. Reject duplicate IDs and duplicate track-source relationships.
 5. Warn when a track has no Spotify or Telegram reference instead of deleting or duplicating it.
 
-JSON Schema handles shapes and types. Referential integrity and duplicate detection belong in Music Assistant validation rules.
+JSON Schema is not enforcing the cross-collection referential-integrity checks or duplicate track-source relationships. Those checks are performed separately. The JSON Schema does enforce document structure, types, required fields, enum values, ID patterns, and unique values in array fields declared with `uniqueItems`.
 
 ## Future Music Assistant
 
