@@ -78,8 +78,34 @@
     } catch { return null; }
   }
 
+  function coverUrl(value) {
+    if (typeof value !== "string" || !value.trim()) return null;
+    try {
+      const parsed = new URL(value);
+      return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.href : null;
+    } catch { return null; }
+  }
+
+  function bindArtwork(scope = document) {
+    scope.querySelectorAll(".track-artwork").forEach(image => {
+      if (image.dataset.artworkBound === "true") return;
+      image.dataset.artworkBound = "true";
+      image.addEventListener("error", () => {
+        if (image.dataset.artworkFailed === "true") return;
+        image.dataset.artworkFailed = "true";
+        image.removeAttribute("src");
+        image.hidden = true;
+        const placeholder = image.closest(".track-art")?.querySelector(".track-art-placeholder");
+        if (placeholder) placeholder.hidden = false;
+      }, {once:true});
+    });
+  }
+
   function trackCard(track) {
     const artists = names(track.artistIds, archive.artists);
+    const artistNames = artists.join(", ") || "Artist details unavailable";
+    const cover = coverUrl(track.cover);
+    const coverAlt = `Cover artwork for ${track.title || "Untitled track"} by ${artistNames}`;
     const embed = track.spotifyUrl ? spotifyEmbed(track.spotifyUrl) : null;
     const refs = archive.trackSources.filter(ref => ref.trackId === track.id && ref.referenceUrl);
     const sourceMap = byId(archive.sources);
@@ -90,10 +116,13 @@
       return `<a class="text-action" href="${escapeHTML(ref.referenceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(label)}</a>`;
     }).join("");
     return `<article class="track-card" data-track="${escapeHTML(track.id)}">
-      <div class="track-art" aria-hidden="true"><span>${escapeHTML((track.title || "♪").slice(0,1).toUpperCase())}</span></div>
+      <div class="track-art">
+        ${cover ? `<img class="track-artwork" src="${escapeHTML(cover)}" alt="${escapeHTML(coverAlt)}" width="300" height="300" loading="lazy" decoding="async">` : ""}
+        <span class="track-art-placeholder" aria-hidden="true"${cover ? " hidden" : ""}>${escapeHTML((track.title || "♪").slice(0,1).toUpperCase())}</span>
+      </div>
       <div class="track-info">
         <h3>${escapeHTML(track.title)}</h3>
-        <p class="track-artist">${escapeHTML(artists.join(", ") || "Artist details unavailable")}</p>
+        <p class="track-artist">${escapeHTML(artistNames)}</p>
         <div class="track-actions">
           ${track.spotifyUrl ? `<a class="text-action" href="${escapeHTML(track.spotifyUrl)}" target="_blank" rel="noopener noreferrer">Open Spotify ↗</a>` : ""}
           ${sourceLinks}
@@ -269,6 +298,7 @@
         const target = $("#category-results");
         target.innerHTML = renderTrackGrid(tracks, "No tracks in this category yet.");
         bindEmbeds(target);
+        bindArtwork(target);
         target.scrollIntoView({behavior:"smooth", block:"start"});
       });
     });
@@ -286,6 +316,7 @@
       });
       result.innerHTML = renderTrackGrid(filtered, "No matching tracks.");
       bindEmbeds(result);
+      bindArtwork(result);
       count.textContent = query ? `${filtered.length} matching tracks` : `${Math.min(6, archive.tracks.length)} selected tracks`;
     };
     input.addEventListener("input", run);
@@ -309,6 +340,7 @@
       bindPlaylistEmbeds();
       bindCategoryButtons();
       bindSearch();
+      bindArtwork();
     } catch (error) {
       $("#app").innerHTML = `<section class="error-state"><p class="eyebrow">A little pause</p><h1>The archive could not load.</h1><p>Check your connection and try again. The rest of the site is still here.</p><button class="button button-dark" type="button" onclick="location.reload()">Try again</button></section>`;
       $("#site-footer").innerHTML = "";
