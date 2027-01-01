@@ -8,10 +8,12 @@
       "artistIds": [
         "artist_28e6fdd827d9afec"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_fcab6e91b46556e5"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dfed999f959177dfc4f33cdc",
       "spotifyUrl": "https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet"
     },
     {
@@ -20,10 +22,13 @@
       "artistIds": [
         "artist_28e6fdd827d9afec"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_fcab6e91b46556e5",
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f20d15ff288e94492f7097eb",
       "spotifyUrl": "https://open.spotify.com/track/3W7KHojYGgYaoX9ogKO9hU"
     },
     {
@@ -32,10 +37,12 @@
       "artistIds": [
         "artist_8108d1fede3e1326"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022a038d3bf875d23e4aeaa84e",
       "spotifyUrl": "https://open.spotify.com/track/4RVwu0g32PAqgUiJoXsdF8"
     },
     {
@@ -44,10 +51,12 @@
       "artistIds": [
         "artist_e29a4588cebab23c"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028863bc11d2aa12b54f5aeb36",
       "spotifyUrl": "https://open.spotify.com/track/2p8IUWQDrpjuFltbdgLOag"
     },
     {
@@ -56,10 +65,12 @@
       "artistIds": [
         "artist_65d1d51f0de9ddab"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0289a392107ebd79818022b3ea",
       "spotifyUrl": "https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK"
     },
     {
@@ -69,10 +80,12 @@
         "artist_3d46e758f92a2bb2",
         "artist_d1582b79535a502e"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02046527a9c176f7c2916f3530",
       "spotifyUrl": "https://open.spotify.com/track/5k38wzpLb15YgncyWdTZE4"
     },
     {
@@ -81,10 +94,12 @@
       "artistIds": [
         "artist_8108d1fede3e1326"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022cafcdd985630d72594ecc49",
       "spotifyUrl": "https://open.spotify.com/track/2uIX8YMNjGMD7441kqyyNU"
     },
     {
@@ -93,10 +108,12 @@
       "artistIds": [
         "artist_e98f388ce82a82fd"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
       "spotifyUrl": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
     },
     {
@@ -105,10 +122,12 @@
       "artistIds": [
         "artist_c1ba5272c9680096"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f8fc9e1b46c32dff21cede72",
       "spotifyUrl": "https://open.spotify.com/track/2ogKhhoMClkFXek7ZgxAhN"
     },
     {
@@ -118,10 +137,12 @@
         "artist_22d81defca2b1286",
         "artist_19137e959336ecc8"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028a31195a371b2233456f6c07",
       "spotifyUrl": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe"
     },
     {
@@ -131,10 +152,12 @@
         "artist_bfe9d3635ea9f370",
         "artist_24e545485405259b"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0860cf0a98e09663c82290c",
       "spotifyUrl": "https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ"
     },
     {
@@ -144,10 +167,12 @@
         "artist_f7061bb25b55c31a",
         "artist_18e73a8b3f286e6a"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_fcab6e91b46556e5"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025566e182b5b94c4e3f5dc4a9",
       "spotifyUrl": "https://open.spotify.com/track/0uqSq5fAKLDtaUTgIV4apz"
     },
     {
@@ -157,10 +182,12 @@
         "artist_f7061bb25b55c31a",
         "artist_a7b9773e9a327697"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_fcab6e91b46556e5"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d3fbe751c9b7a3e23bf3c05",
       "spotifyUrl": "https://open.spotify.com/track/7rSUHwuyzRRobf7hf9HHCs"
     },
     {
@@ -169,10 +196,12 @@
       "artistIds": [
         "artist_f7061bb25b55c31a"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_fcab6e91b46556e5"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02953c45fe90afea7915bc8705",
       "spotifyUrl": "https://open.spotify.com/track/2jIwHzLkeXH6QJRhcizlLG"
     },
     {
@@ -182,10 +211,12 @@
         "artist_b5bce8b764e38a6d",
         "artist_5e6b65e8f3fcc685"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_fcab6e91b46556e5"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dc822800f235096874aa20c8",
       "spotifyUrl": "https://open.spotify.com/track/3QmYSZE5mYQTSklmQhh4cA"
     },
     {
@@ -194,10 +225,12 @@
       "artistIds": [
         "artist_b5bce8b764e38a6d"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_fcab6e91b46556e5"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0270bfbb8d67863e503628df0c",
       "spotifyUrl": "https://open.spotify.com/track/6Rr7TXKOgpApHiqD5zlyd6"
     },
     {
@@ -206,10 +239,12 @@
       "artistIds": [
         "artist_cc074998c0e9d799"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026be9bac15995f089579074de",
       "spotifyUrl": "https://open.spotify.com/track/4pAl7FkDMNBsjykPXo91B3"
     },
     {
@@ -218,10 +253,12 @@
       "artistIds": [
         "artist_15bab85958ea957a"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d0bbfea6226b5c3707de92ed",
       "spotifyUrl": "https://open.spotify.com/track/60ynsPSSKe6O3sfwRnIBRf"
     },
     {
@@ -232,10 +269,12 @@
         "artist_220ce9b820e3e4e4",
         "artist_e32bf40e47d5c933"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b0dd6a5cd1dec96c4119c262",
       "spotifyUrl": "https://open.spotify.com/track/7CyPwkp0oE8Ro9Dd5CUDjW"
     },
     {
@@ -244,10 +283,12 @@
       "artistIds": [
         "artist_e98f388ce82a82fd"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02628d506d5bddb09099db242c",
       "spotifyUrl": "https://open.spotify.com/track/6RUhbFEhrvGISaQ8u2j2JN"
     },
     {
@@ -256,10 +297,12 @@
       "artistIds": [
         "artist_8108d1fede3e1326"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022a038d3bf875d23e4aeaa84e",
       "spotifyUrl": "https://open.spotify.com/track/4T2zre0jqstNJ5Gt0WG9lz"
     },
     {
@@ -268,59 +311,13 @@
       "artistIds": [
         "artist_8108d1fede3e1326"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022a038d3bf875d23e4aeaa84e",
       "spotifyUrl": "https://open.spotify.com/track/4t2OeILB07eMGTXSUbMPEu"
-    },
-    {
-      "id": "track_5b55b04adf4e57f5",
-      "title": "Softcore",
-      "artistIds": [
-        "artist_53708153752b6666"
-      ],
-      "languageIds": [],
-      "genreIds": [],
-      "moodIds": [],
-      "cover": null,
-      "spotifyUrl": "https://open.spotify.com/track/2K7xn816oNHJZ0aVqdQsha"
-    },
-    {
-      "id": "track_179236893b90cca4",
-      "title": "Reflections",
-      "artistIds": [
-        "artist_53708153752b6666"
-      ],
-      "languageIds": [],
-      "genreIds": [],
-      "moodIds": [],
-      "cover": null,
-      "spotifyUrl": "https://open.spotify.com/track/2xql0pid3EUwW38AsywxhV"
-    },
-    {
-      "id": "track_08c79510b672f2a4",
-      "title": "Sweater Weather",
-      "artistIds": [
-        "artist_53708153752b6666"
-      ],
-      "languageIds": [],
-      "genreIds": [],
-      "moodIds": [],
-      "cover": null,
-      "spotifyUrl": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6"
-    },
-    {
-      "id": "track_f492c64a6e95addf",
-      "title": "I Wanna Be Yours",
-      "artistIds": [
-        "artist_0deb1355273d2383"
-      ],
-      "languageIds": [],
-      "genreIds": [],
-      "moodIds": [],
-      "cover": null,
-      "spotifyUrl": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n"
     },
     {
       "id": "track_db4b488fcad0374d",
@@ -328,10 +325,12 @@
       "artistIds": [
         "artist_e98f388ce82a82fd"
       ],
-      "languageIds": [],
+      "languageIds": [
+        "language_9a93bf6b98d6c516"
+      ],
       "genreIds": [],
       "moodIds": [],
-      "cover": null,
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028b58d20f1b77295730db15b4",
       "spotifyUrl": "https://open.spotify.com/track/51ZQ1vr10ffzbwIjDCwqm4"
     }
   ],
@@ -475,7 +474,16 @@
       "websiteUrl": null
     }
   ],
-  "languages": [],
+  "languages": [
+    {
+      "id": "language_fcab6e91b46556e5",
+      "name": "farsi"
+    },
+    {
+      "id": "language_9a93bf6b98d6c516",
+      "name": "English"
+    }
+  ],
   "genres": [],
   "moods": [],
   "sources": [
@@ -530,10 +538,6 @@
         "track_6e6fe738b2410048",
         "track_aea6ed3ea6c9d5f2",
         "track_2c51be792192d932",
-        "track_5b55b04adf4e57f5",
-        "track_179236893b90cca4",
-        "track_08c79510b672f2a4",
-        "track_f492c64a6e95addf",
         "track_db4b488fcad0374d",
         "track_865194b6f3074bf4"
       ]
